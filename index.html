@@ -159,6 +159,10 @@
   .quote p { font-style: italic; margin-top: 0.3rem; }
   .quote .who { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
   .hidden { display: none; }
+  .places { list-style: none; display: grid; gap: 0.35rem 1rem; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); margin-top: 0.8rem; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 0.95rem; }
+  .places a { text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
+  .places a:hover, .places a:focus-visible { border-bottom-color: var(--navy); }
+  .browse { display: inline-block; margin: 0.9rem 0 0 0.6rem; color: var(--cream); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 1rem; }
 </style>
 </head>
 <body>
@@ -169,6 +173,7 @@
   <p class="tagline">"I am travelling today. Where and when can I conveniently attend Mass?"</p>
   <p class="sub">Find Saturday Vigil and Sunday Masses on your route or near where you're going, anywhere in the UK.</p>
   <a class="open-app" href="https://app.catholictraveller.org/">Open the app</a>
+  <a class="browse" href="https://app.catholictraveller.org/churches/">or browse churches</a>
 </header>
 
 <main>
@@ -180,6 +185,47 @@
       <div class="card"><h3>Traveller details</h3><p>Parking, motorway access and accessibility information.</p></div>
     </div>
     <p class="quiet" style="margin-top:1rem;">Covers Catholic churches across the UK. Spotted a missing church or a wrong Mass time? You can fix it in the <a href="https://app.catholictraveller.org/">app</a>: use <em>Suggest a missing church</em> in the ☰ menu, or the edit button on any church's page.</p>
+  </section>
+
+  <section>
+    <h2>Find Mass by place</h2>
+    <p>Every church in the app has its own page with its weekend Mass times, when they were last checked, directions and parish details. <a href="https://app.catholictraveller.org/churches/">Browse all churches by diocese</a>, or start with a cathedral city:</p>
+    <ul class="places">
+      <li><a href="https://app.catholictraveller.org/churches/st-marys-cathedral-aberdeen/">Aberdeen</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-patricks-cathedral-armagh/">Armagh</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-our-lady-and-st-philip-howard-arundel/">Arundel</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-margarets-cathedral-ayr/">Ayr</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-peters-cathedral-belfast/">Belfast</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-chads-cathedral-birmingham/">Birmingham</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-mary-and-st-helen-brentwood/">Brentwood</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/clifton-cathedral-bristol/">Bristol</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/metropolitan-cathedral-church-of-st-david-cardiff/">Cardiff</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-eugenes-cathedral-derry/">Derry</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-andrews-cathedral-dundee/">Dundee</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-marys-cathedral-edinburgh/">Edinburgh</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-andrews-cathedral-glasgow/">Glasgow</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/lancaster-cathedral/">Lancaster</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-anne-leeds/">Leeds</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/liverpool-cathedral/">Liverpool</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/westminster-cathedral/">London: Westminster</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-georges-cathedral-london/">London: Southwark</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-marys-cathedral-middlesbrough/">Middlesbrough</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-our-lady-of-good-aid-motherwell/">Motherwell</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-mary-newcastle-upon-tyne/">Newcastle</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-of-ss-patrick-and-colman-newry/">Newry</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-of-our-lady-immaculate-and-st-thomas-of-canterbury-northampton/">Northampton</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-john-the-baptist-cathedral-norwich/">Norwich</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-barnabas-nottingham/">Nottingham</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-columbas-cathedral-oban/">Oban</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-mirins-cathedral-paisley/">Paisley</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-mary-and-st-boniface-plymouth/">Plymouth</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-of-st-john-the-evangelist-portsmouth/">Portsmouth</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/st-john-the-evangelist-salford/">Salford</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-st-marie-norfolk-row/">Sheffield</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/the-cathedral-shrewsbury/">Shrewsbury</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/co-cathedral-church-of-st-joseph-swansea/">Swansea</a></li>
+      <li><a href="https://app.catholictraveller.org/churches/cathedral-church-of-our-lady-of-sorrows-wrexham/">Wrexham</a></li>
+    </ul>
   </section>
 
   <section>
