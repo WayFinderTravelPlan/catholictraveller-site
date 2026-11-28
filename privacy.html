@@ -47,7 +47,7 @@
 </header>
 
 <main>
-  <p class="meta">Effective date: 1 October 2026 (updated: what is stored on your device) · Applies to the Catholic Traveller web app, the Catholic Traveller mobile application, and this website.</p>
+  <p class="meta">Effective date: 28 November 2026 (updated: anonymous visit counts) · Applies to the Catholic Traveller web app, the Catholic Traveller mobile application, and this website.</p>
 
   <p>Catholic Traveller exists to help Catholics find suitable Masses whilst travelling. We collect as little information about you as we can, and we do not sell or share your data with advertisers. There are no adverts in the app.</p>
 
@@ -76,7 +76,7 @@
     <li>No user account is required to use the app, and none is created.</li>
     <li>We do not collect your name, email address, or contacts through the app.</li>
     <li>We do not show adverts and we do not use advertising or tracking identifiers.</li>
-    <li>We do not use analytics or tracking cookies.</li>
+    <li>We do not use analytics or tracking cookies. We count visits with Cloudflare Web Analytics, which uses no cookies, stores nothing on your device and does not identify or follow you between visits or sites.</li>
     <li>We do not sell data to anyone, in any circumstance.</li>
   </ul>
 
@@ -89,7 +89,7 @@
     <li><strong>Photon</strong> (Komoot), <strong>postcodes.io</strong> and <strong>Nominatim</strong> (OpenStreetMap Foundation) — turn the place names and postcodes you type into locations.</li>
     <li><strong>Google Gemini</strong> — used by the automated reviewer to check submitted reports against parish websites, as described above.</li>
     <li><strong>Resend</strong> &mdash; sends us (the administrators) email summaries of problem reports and feedback. Nothing is emailed to you, and your email address is never collected.</li>
-    <li><strong>Cloudflare</strong> — hosts the web app and protects it from automated abuse.</li>
+    <li><strong>Cloudflare</strong> — hosts the web app and protects it from automated abuse. Cloudflare Web Analytics also gives us anonymous totals for the web app and this website: how many pages were viewed, which pages, which site referred the visit, and the broad type of device, browser and country. It sets no cookies and keeps nothing on your device.</li>
   </ul>
   <p>Like any website, these providers may process standard technical information such as your IP address in order to deliver their service.</p>
 
@@ -103,7 +103,7 @@
   <p>Under UK data protection law (UK GDPR), you have rights over personal data held about you, including access, correction, and erasure. Because the app holds so little, in most cases there will be nothing to retrieve — but if you have submitted a report or contacted us by email and would like it reviewed or deleted, write to us at the address below and we will respond. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk/">ico.org.uk</a>).</p>
 
   <h2>This website</h2>
-  <p>This website is a static informational page hosted on GitHub Pages, with its domain name (DNS) managed by Cloudflare; the web app is served by Cloudflare Pages. Those providers may process standard technical logs (such as IP addresses) to deliver the site. This website itself sets no cookies and runs no analytics.</p>
+  <p>This website is a static informational page hosted on GitHub Pages, with its domain name (DNS) managed by Cloudflare; the web app is served by Cloudflare Pages. Those providers may process standard technical logs (such as IP addresses) to deliver the site. This website itself sets no cookies. It uses Cloudflare Web Analytics, described above, to count visits anonymously.</p>
   <p>The feedback form and the "What travellers say" section on the home page talk directly to our Supabase database. If you send feedback, your browser keeps a random anonymous identifier in its local storage (the same kind the app uses) so repeated submissions can be told apart and limited; it is not linked to your identity.</p>
 
   <h2>Changes</h2>
@@ -119,5 +119,6 @@
   <a href="terms.html">Terms &amp; disclaimer</a>
 </footer>
 
+<!-- Cloudflare Web Analytics (cookie-free page counts; see privacy.html) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8d82d2d156e94543b24963faaf2f65bb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
